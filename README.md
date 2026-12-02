@@ -1,3 +1,10 @@
+# rofi — fork of adi1090x/rofi
+This is a personal **fork of [adi1090x/rofi](https://github.com/adi1090x/rofi)** (**GPL-3.0**; see LICENSE), made in good faith.
+Upstream themes target **1920x1080**; on 2k (2560x1440) elements look smaller and `margin`/`padding` need adjusting.
+**Status:** currently unmodified; not yet configured (blocked by …). Planned: adjust scaling for a 2k monitor. Not affiliated with or endorsed by upstream.
+
+---
+
 <!-- A huge collection of Rofi themes -->
 
 <p align="center">
